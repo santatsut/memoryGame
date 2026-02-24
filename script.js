@@ -40,7 +40,7 @@ function initGame() {
             break;
     } 
 
-
+    levelText.innerHTML = `Level: ${level + 1}`;
     gameBoard.style.width = `${cellsPerLevel[level]*100}px`;
     gameBoard.style.height = `${cellsPerLevel[level]*100}px`;
     gameBoard.style.gridTemplateColumns = `repeat(${cellsPerLevel[level]}, 1fr)`;
@@ -49,6 +49,7 @@ function initGame() {
     totalCells = cellsPerLevel[level]**2;
     hiddenCells = hiddenCellsPerLevel[level];
     console.log("amount of hidden cells:", hiddenCells);
+
 
 
 
